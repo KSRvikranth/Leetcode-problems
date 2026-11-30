@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0046-permutations) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KSRvikranth/Leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Math
 |  |
@@ -36,4 +37,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
+## Sorting
+|  |
+| ------- |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 <!---LeetCode Topics End-->
