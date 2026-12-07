@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0046-permutations) |
 | [1357-apply-discount-every-n-orders](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KSRvikranth/Leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Math
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KSRvikranth/Leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## String
 |  |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -67,11 +70,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
