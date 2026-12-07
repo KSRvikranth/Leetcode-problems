@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KSRvikranth/Leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Math
 |  |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KSRvikranth/Leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## String
 |  |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -71,12 +74,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
