@@ -11,12 +11,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KSRvikranth/Leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## String
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Stack
@@ -63,10 +65,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
