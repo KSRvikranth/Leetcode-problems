@@ -1,8 +1,7 @@
 class Solution:
     def waysToSplitArray(self, nums: list[int]) -> int:
         s=0
-        for i in range(len(nums)):
-            s+=nums[i]
+        s=sum(nums)
         s1=0
         c=0
         for i in range(len(nums)-1):
