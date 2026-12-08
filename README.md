@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -89,9 +90,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1357-apply-discount-every-n-orders](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Design
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
