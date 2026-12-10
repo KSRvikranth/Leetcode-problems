@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2256-minimum-average-difference](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2270-number-of-ways-to-split-array) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KSRvikranth/Leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -48,15 +49,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Sorting
 |  |
 | ------- |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Binary Search
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1201-ugly-number-iii) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Combinatorics
 |  |
 | ------- |
@@ -94,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1357-apply-discount-every-n-orders](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Design
 |  |
 | ------- |
