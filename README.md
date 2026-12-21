@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0046-permutations) |
+| [0136-single-number](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0136-single-number) |
 | [0496-next-greater-element-i](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0503-next-greater-element-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
@@ -155,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0503-next-greater-element-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
