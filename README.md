@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1357-apply-discount-every-n-orders](https://github.com/KSRvikranth/Leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/KSRvikranth/Leetcode-problems/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -115,9 +116,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0876-middle-of-the-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/KSRvikranth/Leetcode-problems/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
